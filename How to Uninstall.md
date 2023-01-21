@@ -1,4 +1,4 @@
-```
+```sh
 bash ~/.config/nvim/bin/oxygen uninstall
 ```
 
