@@ -1,1 +1,1 @@
-Windows is not supported and we don't have any plans to support Windows but you can try WSL.
+Windows is not supported and I DONT HAVE ANY PLANS to support it. You can try WSL tho
